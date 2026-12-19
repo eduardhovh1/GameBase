@@ -1,0 +1,7 @@
+
+# Eduard must review all changes across the repository
+* @eduardhovh1
+
+# Protect GitHub configuration files
+/.github/ @eduardhovh1
+/.github/CODEOWNERS @eduardhovh1
